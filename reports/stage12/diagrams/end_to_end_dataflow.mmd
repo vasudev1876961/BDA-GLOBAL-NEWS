@@ -1,0 +1,8 @@
+flowchart TD
+    A["Raw TSV (87,298,046 rows)"] --> B["Snappy Parquet (87,297,400 rows)"]
+    A --> Q["Quarantine Parquet (646 rows)"]
+    B --> C["Cleaned Parquet (86,487,552 rows)"]
+    C --> D["Stage 4-7 Aggregated CSVs"]
+    C --> E["DuckDB Zero-Copy Views"]
+    D --> E
+    E --> F["Streamlit Dashboard"]

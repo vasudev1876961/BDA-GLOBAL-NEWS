@@ -1,0 +1,12 @@
+flowchart LR
+    A["GDELT.MASTERREDUCEDV2.TXT (6.13 GB, 87.3M rows)"] --> B["PySpark Ingestion (Stage 3)"]
+    B --> C["Parquet Intermediate (87.3M valid + 646 quarantined)"]
+    C --> D["PySpark Cleaning & EDA (Stage 4: 86.5M cleaned)"]
+    D --> E["Structured Event Intelligence (Stage 5)"]
+    D --> F["Topic Modelling - 10k Sample (Stage 6)"]
+    E --> G["Event Discovery & Geo Hotspots (Stage 7)"]
+    D --> G
+    E --> H["DuckDB + SQLite Storage (Stage 9)"]
+    F --> H
+    G --> H
+    H --> I["Streamlit 7-Page Dashboard (Stage 10)"]

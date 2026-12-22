@@ -1,0 +1,4 @@
+flowchart TD
+    A["Parquet (86.5M) + Stage 4-7 CSVs"] -->|Zero-Copy Views| B["DuckDB (analytics.duckdb)"]
+    B --> C["8 Bounded vw_* Views"]
+    D["SQLite (metadata.sqlite)"] --> E["dataset_registry & table_registry (13 rows)"]

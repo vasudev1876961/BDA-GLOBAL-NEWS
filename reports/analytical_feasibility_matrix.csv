@@ -1,0 +1,12 @@
+module,capability,feasibility_status,required_data_fields,recommended_implementation
+Big Data Processing,Distributed ingestion,FULLY SUPPORTED,"All 17 TSV columns",PySpark CSV/TSV reader with explicit schema and short-row handling
+Big Data Processing,Data cleaning & Parquet conversion,FULLY SUPPORTED,"Date, Source, Target, CAMEOCode, Geo*",PySpark cleaning + Snappy Parquet partitioned by Year/Month
+Big Data Processing,Spark SQL & Scalability benchmarking,FULLY SUPPORTED,"All 17 columns (87.3M rows)",Spark SQL queries + Pandas vs PySpark & partition benchmarks
+NLP,Tokenization & TF-IDF / Keyword extraction,PARTIALLY SUPPORTED,"CAMEOCode, Source, Target (no article text)",Map CAMEO/Actor codes to descriptions; run TF-IDF on event descriptions
+NLP,Named Entity Recognition (NER),NOT SUPPORTED,"Full article text (unavailable)",Use structured Source/Target actor codes as pre-extracted entities
+NLP,Sentiment analysis,PARTIALLY SUPPORTED,"Goldstein, QuadClass (no article text)",Use Goldstein (-10 to +10) & QuadClass (1-4) as tone/cooperation proxies
+Topic Intelligence,Topic modelling & evolution,PARTIALLY SUPPORTED,"CAMEOCode, Date, NumEvents",Group/cluster by CAMEO hierarchy & actor-event patterns over time
+Event Intelligence,Event discovery & clustering,FULLY SUPPORTED,"Date, Source, Target, CAMEOCode, ActionGeo*",Cluster events by date, actor pairs, CAMEO category, and geo coordinates
+Event Intelligence,Duplicate detection,PARTIALLY SUPPORTED,"Date, Source, Target, CAMEOCode",Exact/near-duplicate check on structured event tuples (already reduced)
+Geospatial Analytics,Country/Lat-Lon mapping & distributions,FULLY SUPPORTED,"ActionGeoLat, ActionGeoLong, SourceGeo*, TargetGeo*",PySpark geo aggregation + Plotly/Folium heatmaps & choropleths
+Narrative Intelligence,Cross-source narrative comparison,REQUIRES ADDITIONAL DATA,"Media source names, article text, URLs",Compare actor-pair & QuadClass/Goldstein patterns instead of media outlets

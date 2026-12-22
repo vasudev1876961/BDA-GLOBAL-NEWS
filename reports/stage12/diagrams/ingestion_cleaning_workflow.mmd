@@ -1,0 +1,6 @@
+flowchart LR
+    A["TSV Reader (PERMISSIVE)"] --> B["Schema & Date Validation"]
+    B -->|Valid/Padded| C["Ingested Parquet"]
+    B -->|Malformed| D["Quarantine"]
+    C --> E["Date, Actor, Event, Geo Cleaners"]
+    E --> F["Cleaned Parquet (Year-partitioned)"]

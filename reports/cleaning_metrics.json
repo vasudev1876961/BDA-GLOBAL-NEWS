@@ -1,0 +1,15 @@
+{
+  "input_dir": "C:\\Users\\vasud\\OneDrive\\Desktop\\GDELT.MASTERREDUCEDV2.1979-2013\\data\\intermediate\\gdelt_ingested.parquet",
+  "output_dir": "C:\\Users\\vasud\\OneDrive\\Desktop\\GDELT.MASTERREDUCEDV2.1979-2013\\data\\processed\\gdelt_cleaned.parquet",
+  "start_time_utc": "2026-12-12T06:33:22.940344+00:00",
+  "end_time_utc": "2026-12-12T06:38:45.095277+00:00",
+  "duration_seconds": 322.09,
+  "input_records": 87297400,
+  "output_records": 86487552,
+  "removed_records": 809848,
+  "records_per_second": 268520.87,
+  "parquet_output_size_bytes": 1604739918,
+  "parquet_file_count": 74,
+  "cpu_percent": 5.7,
+  "memory_used_percent": 95.7
+}

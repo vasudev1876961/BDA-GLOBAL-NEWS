@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Original & generated data (keep 6.13 GB GDELT file out of Git)
+GDELT.MASTERREDUCEDV2.TXT
+data/original/*
+data/intermediate/*
+data/processed/*
+data/temp/*
+!data/**/.gitkeep
+
+# Logs & Spark temp
+logs/*.log
+spark-warehouse/
+derby.log
+metastore_db/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

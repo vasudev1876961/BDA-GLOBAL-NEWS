@@ -1,0 +1,2 @@
+filename,format,file_size_bytes,file_size_gb,compression,exact_record_count,num_columns,delimiter,encoding,has_full_article_text,has_geocoordinates,has_tone_proxy
+GDELT.MASTERREDUCEDV2.TXT,TSV,6581409407,6.13,None,87298046,17,TAB,UTF-8,False,True,True

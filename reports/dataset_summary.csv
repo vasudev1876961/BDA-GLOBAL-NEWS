@@ -1,0 +1,2 @@
+filename,file_size_bytes,file_size_gb,delimiter,encoding,sample_rows_checked,num_columns,date_range_in_sample,exact_duplicates_in_sample,has_full_article_text,has_geocoordinates,has_sentiment_or_goldstein
+GDELT.MASTERREDUCEDV2.TXT,6581409407,6.13,TAB,UTF-8,500000,17,19790101-19810121,0,False,True,True

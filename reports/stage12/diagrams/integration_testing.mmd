@@ -1,0 +1,4 @@
+flowchart LR
+    A["Synthetic TSV"] --> B["Ingestion -> Cleaning -> EDA"]
+    C["Synthetic Events"] --> D["CAMEO -> NMF -> Event Discovery"]
+    E["Temp DuckDB/SQLite"] --> F["Dashboard Query Service"]

@@ -1,0 +1,5 @@
+flowchart LR
+    A["Cleaned Parquet (10k Sample, Year=2013)"] --> B["Generated Structured-Event Descriptions"]
+    B --> C["TF-IDF / BoW"]
+    C --> D["NMF / MiniBatchKMeans / LDA"]
+    D --> E["6 Topic Profiles, Geo Grid, Actor Edges"]

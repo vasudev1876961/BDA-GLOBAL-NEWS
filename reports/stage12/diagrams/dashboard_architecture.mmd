@@ -1,0 +1,4 @@
+flowchart LR
+    A["app.py (Sidebar Navigation)"] --> B["query_service.py (st.cache_data)"]
+    B --> C["database.py (Read-Only DuckDB/SQLite)"]
+    C --> D["7 Modular Pages + Plotly Charts"]

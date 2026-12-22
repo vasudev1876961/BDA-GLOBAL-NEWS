@@ -1,0 +1,6 @@
+flowchart LR
+    A["Cleaned Parquet (86.5M)"] --> B["CAMEO & QuadClass Enrichment"]
+    B --> C["Category Counts (24 rows)"]
+    B --> D["Actor Network (500 edges, 105 actors)"]
+    B --> E["Temporal Trends (730 rows)"]
+    B --> F["5k Sample TF-IDF + MiniBatchKMeans"]
