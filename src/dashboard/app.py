@@ -46,12 +46,19 @@ def main() -> None:
         return
 
     st.sidebar.title("Global News Intelligence")
-    st.sidebar.caption("GDELT 1.0 Reduced (86.5M Cleaned Events)")
+    st.sidebar.caption("GDELT 1.0 Reduced (86.5M Cleaned Events, 1979–2013)")
     page = st.sidebar.radio("Navigation", PAGES)
 
     start_year, end_year = 1979, 2013
     if page in ("Temporal Event Intelligence", "Event Discovery & Anomalies"):
         start_year, end_year = st.sidebar.slider("Year Range", 1979, 2013, (1979, 2013))
+
+    st.sidebar.markdown("---")
+    st.sidebar.info(
+        "**Architecture:** PySpark 4.3 → Snappy Parquet → DuckDB Zero-Copy Views → Streamlit.\n\n"
+        "**Note:** GDELT 1.0 Reduced contains structured event records (not raw article text). "
+        "Goldstein (-10 to +10) measures event cooperation/conflict."
+    )
 
     if page == "Executive Overview":
         overview.render()
